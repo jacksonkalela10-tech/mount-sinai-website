@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mount Sinai Christian Church</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#111;
+    color:white;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.7);
+}
+
+header h1{
+    color:gold;
+}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url('church.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h2{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.btn{
+    padding:15px 35px;
+    background:gold;
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+    transform:scale(1.05);
+}
+
+.section{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.card{
+    background:#1c1c1c;
+    padding:30px;
+    width:300px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:gold;
+    margin-bottom:15px;
+}
+
+footer{
+    background:black;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<header>
+    <h1>Mount Sinai Christian Church</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="media.html">Media</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero hidden hidden">
+
+<div class="hero-content">
+
+<h2>WELCOME HOME</h2>
+
+<p>Join us as we Worship, Grow and Encounter God together. </p>
+
+<a href="#" class="btn">Join Us EverySunday</a>
+
+</div>
+
+</section>
+
+<section class="section hidden">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Sunday Worship</h3>
+<p>Join us every Sunday for powerful worship and the Word.</p>
+</div>
+
+<div class="card">
+<h3>Youth Ministry</h3>
+<p>Empowering young people through Christ and fellowship.</p>
+</div>
+
+<div class="card">
+<h3>FacebookLive Streaming</h3>
+<p>Watch our sundayservices live from anywhere in the world.</p>
+</div>
+
+</div>
+<section class="section hidden">
+
+<h2>Church Moments 📸</h2>
+
+<div class="cards">
+
+<img 
+ src="IMG_5873 (2).JPG" 
+ alt="Church Image"
+ width="400"
+ style="border-radius:15px; box-shadow:0 0 20px rgba(0,0,0,0.4)">
+
+<img
+    src="IMG 1.JPG" 
+    alt="Fellowship Image" 
+    width="300"
+    style="border-radius:15px; box-shadow:0 0 20px rgba(0,0,0,0.4)">
+<img
+    src="IMG 2.JPG" 
+    alt="Youth Image" 
+    width="400"
+    style="border-radius:15px; box-shadow:0 0 20px rgba(0,0,0,0.4)">
+
+</section>
+
+<a href="about.html">
+  <button>Learn More</button>
+</a>
+
+<footer class="footer">
+    
+    <p>© 2026 Mount Sinai Christian Church. All rights reserved.</p>
+
+
+    <p>Designed with faith and excellence.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+
